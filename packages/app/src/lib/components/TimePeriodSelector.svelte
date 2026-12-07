@@ -15,7 +15,7 @@
 		// the selection's series whether or not it is on screen: the hover names its
 		// count under the city-wide bars
 		selectionHistogram?: Histogram | null;
-		// names the local series ("deze cel", a place name); shown only while it is on screen
+		// names the local series ("deze tegel", a place name); shown only while it is on screen
 		localLabel?: string;
 		// the switch between the city-wide and the selection's series: rendered only
 		// when the page hands over a handler (desktop); on/available describe its state
@@ -132,24 +132,65 @@
 		}
 	}
 
+	// where the dragging pointer last was, and the frame loop that scrolls the row
+	// while it is within EDGE pixels of an edge of the visible window
+	const EDGE = 40;
+	const EDGE_SPEED = 10;
+	let dragX = 0;
+	let edgeFrame = 0;
+
 	function handleDragStart(event: PointerEvent) {
 		isDragging = true;
+		dragX = event.clientX;
 		event.preventDefault();
+		cancelAnimationFrame(edgeFrame);
+		edgeFrame = requestAnimationFrame(scrollAtEdge);
+	}
+
+	// the period under the pointer, measured on the track as it is scrolled now
+	function selectAt(clientX: number) {
+		if (!trackElement) return;
+		const rect = trackElement.getBoundingClientRect();
+		const percentage = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+		const newIndex = Math.round(percentage * (timePeriods.length - 1));
+		if (newIndex !== currentIndex) {
+			handleIndexChange(newIndex);
+		}
 	}
 
 	function handlePointerMove(event: PointerEvent) {
-		if (!isDragging || !trackElement) return;
+		if (!isDragging) return;
+		dragX = event.clientX;
+		selectAt(dragX);
+	}
 
-		const rect = trackElement.getBoundingClientRect();
-		const dragX = event.clientX - rect.left;
-		const percentage = Math.max(0, Math.min(1, dragX / rect.width));
-		const newIndex = Math.round(percentage * (timePeriods.length - 1));
-
-		handleIndexChange(newIndex);
+	// A drag held near an edge scrolls the row on, so it can reach the periods out of
+	// view; a still pointer sends no moves, hence a frame loop.
+	function scrollAtEdge() {
+		if (!isDragging) {
+			edgeFrame = 0;
+			return;
+		}
+		if (scrollWrapper) {
+			const rect = scrollWrapper.getBoundingClientRect();
+			let speed = 0;
+			if (dragX < rect.left + EDGE) {
+				speed = -EDGE_SPEED;
+			} else if (dragX > rect.right - EDGE) {
+				speed = EDGE_SPEED;
+			}
+			if (speed !== 0) {
+				scrollWrapper.scrollLeft += speed;
+				selectAt(dragX);
+			}
+		}
+		edgeFrame = requestAnimationFrame(scrollAtEdge);
 	}
 
 	function handlePointerUp() {
 		isDragging = false;
+		cancelAnimationFrame(edgeFrame);
+		edgeFrame = 0;
 	}
 
 	function handleKeyDown(event: KeyboardEvent) {
@@ -199,8 +240,8 @@
 </script>
 
 <!-- Global pointer events for drag behavior: mouse drags reach the document directly;
-     touch drags reach it by bubbling from the pressed bin, which implicitly captures
-     the pointer and blocks scrolling via touch-action -->
+     touch drags reach it by bubbling from the selected bin, which implicitly captures
+     the pointer and, alone among the bins, blocks scrolling via touch-action -->
 <svelte:document
 	onpointermove={handlePointerMove}
 	onpointerup={handlePointerUp}

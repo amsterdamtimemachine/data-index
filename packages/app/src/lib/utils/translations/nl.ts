@@ -79,8 +79,8 @@ export const NL = {
 	// the dropdown's text search row; {term} stands for what was typed
 	searchInData: 'Zoek ‘{term}’ in gegevens',
 	clearSearchFilter: 'Verwijder zoekfilter',
-	cellsOf: 'Cellen van',
-	cellOf: 'Cel van',
+	cellsOf: 'Tegels van',
+	cellOf: 'Tegel van',
 	clearPlaceFilter: 'Verwijder plekfilter',
 	imageUnavailable: 'Afbeelding niet beschikbaar',
 	noFeaturesForSelection: 'Geen features gevonden voor deze selectie en periode.',
@@ -130,7 +130,7 @@ export const NL = {
 	closeFeature: 'Feature sluiten',
 	closeFeaturesPanel: 'Paneel sluiten',
 	expandImage: 'Afbeelding vergroten',
-	selectedCellPosition: 'Positie van de geselecteerde cel op de kaart',
+	selectedCellPosition: 'Positie van de geselecteerde tegel op de kaart',
 	panelWidth: 'Paneelbreedte (kolommen)',
 
 	// controls, for screen readers
@@ -146,7 +146,7 @@ export const NL = {
 		'Klik op {button} rechtsonder om de tijdlijn van de selectie te tonen: daar zie je in welke periodes de selectie wel features heeft.',
 	emptyPanelBarHint:
 		'Kies op de tijdlijn {picture} een periode met een rode balk: daar heeft de selectie wel features.',
-	emptyPanelOtherCell: 'Of kies een andere cel op de kaart.',
+	emptyPanelOtherCell: 'Of kies een andere tegel op de kaart.',
 	localTimelineAlt: 'Tijdlijn van de selectie met rode balken',
 	// the timeline hover
 	// the cell under the pointer, in the order its id has in a link (cell=51_53)
@@ -172,20 +172,20 @@ export const NL = {
 	// the collapsed filter status line
 	statusAtScale: 'op',
 	statusInDatasets: 'in',
-	statusInCellsOf: 'in de cellen van',
+	statusInCellsOf: 'in de tegels van',
 	statusWithSearch: 'met zoekterm',
 	statusAboutTopics: 'over',
 	// the search tooltip; {border} stands for the map's outline glyph
 	markTooltip: 'Gemarkeerde woorden zijn wat je zoekterm vond.',
 	searchTooltip:
-		'Een zoekterm doorzoekt titels, beschrijvingen en de gegevens op de kaart, zoals auteur, geboorteplaats, film of dagboektekst, binnen de toegepaste filters. Wat gevonden is, staat gemarkeerd op de kaart. Bij een gekozen plek markeert de gouden rand {border} op de kaart de cellen waarin de plek ligt.',
-	ofThisCell: 'van deze cel',
-	timelineOfCell: 'Tijdlijn van deze cel',
+		'Een zoekterm doorzoekt titels, beschrijvingen en de gegevens op de kaart, zoals auteur, geboorteplaats, film of dagboektekst, binnen de toegepaste filters. Wat gevonden is, staat gemarkeerd op de kaart. Bij een gekozen plek markeert de gouden rand {border} op de kaart de tegels waarin de plek ligt.',
+	ofThisCell: 'van deze tegel',
+	timelineOfCell: 'Tijdlijn van deze tegel',
 	timelineOf: 'Tijdlijn van',
 	toggleLocalTimeline: 'Tijdlijn van de selectie tonen',
 	toggleGlobalTimeline: 'Tijdlijn van de hele stad tonen',
-	ofCellsOf: 'van de cellen van',
-	ofCellOf: 'van de cel van',
+	ofCellsOf: 'van de tegels van',
+	ofCellOf: 'van de tegel van',
 	// after an old place name, the name it goes by now; {name} stands for it
 	nowKnownAs: '(nu {name})',
 	// place window words: "vanaf 1923", "1380 tot 1663", "in 1853"

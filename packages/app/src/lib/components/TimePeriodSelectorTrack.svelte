@@ -17,7 +17,8 @@
 		onIndexChange: (newIndex: number) => void;
 		timelineHeight: number;
 		onKeyDown?: (event: KeyboardEvent) => void;
-		// a press on a bin starts a drag; the selector follows the pointer from there
+		// a mouse press on any bin, or a touch on the selected one, starts a drag; the
+		// selector follows the pointer from there
 		onDragStart: (event: PointerEvent) => void;
 	}
 	let {
@@ -89,12 +90,30 @@
 		);
 	});
 
-	// a press selects the bin under the pointer and starts a drag from it. The drag
-	// cancels the press's default, which would also have moved focus, so the slider
-	// takes focus itself: the arrow keys then step the timeline instead of panning the map.
+	// what pressed the last bin: a touch selects on release, so a swipe can scroll the row
+	let pressedBy = 'mouse';
+
+	// A mouse press selects the bin under the pointer and starts a drag from it. A touch
+	// drags only from the selected bin; on any other it waits for the release, since a
+	// swipe there scrolls the row. The drag cancels the press's default, which would also
+	// have moved focus, so the slider takes focus itself: the arrow keys then step the
+	// timeline instead of panning the map.
 	function handleBinPointerDown(event: PointerEvent, index: number) {
+		pressedBy = event.pointerType;
+		if (event.pointerType === 'touch' && index !== currentIndex) {
+			return;
+		}
 		onIndexChange(index);
 		onDragStart(event);
+		slider?.focus({ preventScroll: true });
+	}
+
+	// a tap: the browser sends no click after a touch that scrolled
+	function handleBinClick(index: number) {
+		if (pressedBy !== 'touch') {
+			return;
+		}
+		onIndexChange(index);
 		slider?.focus({ preventScroll: true });
 	}
 </script>
@@ -115,15 +134,19 @@
 	onkeydown={onKeyDown}
 >
 	<!-- a press area per period, for the pointer only: a slider's parts are not separate
-	     controls, so they take no focus and screen readers hear the slider's value -->
+	     controls, so they take no focus and screen readers hear the slider's value. Only
+	     the selected bin keeps a touch from scrolling, so a touch drags from there and
+	     swipes anywhere else scroll the row. -->
 	{#each bins as bin, i (i)}
 		{@const barWidth = 100 / bins.length}
 		{@const x = (i / bins.length) * 100}
 		<div
 			aria-hidden="true"
-			class="absolute h-full bg-transparent hover:border-atm-gold-darkest-hover hover:border-[4px] cursor-pointer touch-none"
+			class="absolute h-full bg-transparent hover:border-atm-gold-darkest-hover hover:border-[4px] cursor-pointer"
+			class:touch-none={i === currentIndex}
 			style="left: {x}%; width: {barWidth}%;"
 			onpointerdown={(e) => handleBinPointerDown(e, i)}
+			onclick={() => handleBinClick(i)}
 			onmouseenter={(e) => handleMouseEnter(e, bin, i)}
 			onmouseleave={handleMouseLeave}
 			onmousemove={handleMouseMove}

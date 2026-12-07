@@ -15,7 +15,7 @@ function countWords(count: number): string {
 	return `${count} ${translate('featureMany')}`;
 }
 
-/** The panel's list: "Pagina 3 van 12, 1204 features van deze cel"; no page part on a single page. */
+/** The panel's list: "Pagina 3 van 12, 1204 features van deze tegel"; no page part on a single page. */
 export function resultsSentence(
 	count: number,
 	page: number,
