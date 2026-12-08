@@ -114,6 +114,8 @@ export const EN: Record<TranslationKey, string> = {
 	none: 'No',
 	opensInNewWindow: 'opens in a new window',
 	mapRegion: 'Map of Amsterdam',
+	timelineRegion: 'Timeline',
+	siteNavigation: 'Main menu',
 	mapCanvas: 'Map, move with the arrow keys',
 	mapKeyboardHint: 'Choose a place with the search field, or a period with the timeline.',
 	explainAbout: 'About',

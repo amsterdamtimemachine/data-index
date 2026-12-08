@@ -13,6 +13,7 @@
 </script>
 
 <nav
+	aria-label={translate('siteNavigation')}
 	class={mergeCss(
 		'w-full bg-atm-sand flex items-center justify-between h-[50px] border-b border-atm-sand-border',
 		className

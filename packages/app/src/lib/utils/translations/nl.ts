@@ -121,6 +121,9 @@ export const NL = {
 	opensInNewWindow: 'opent in nieuw venster',
 	// the map region and its canvas, which the arrow keys pan
 	mapRegion: 'Kaart van Amsterdam',
+	// the timeline and the site's own menu, as screen readers list them among the page's parts
+	timelineRegion: 'Tijdlijn',
+	siteNavigation: 'Hoofdmenu',
 	mapCanvas: 'Kaart, verschuif met de pijltjestoetsen',
 	mapKeyboardHint: 'Kies een plek met het zoekveld, of een periode met de tijdlijn.',
 	// a filter section's question mark; the heading follows

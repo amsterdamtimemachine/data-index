@@ -249,7 +249,11 @@
 />
 
 {#if histogram?.bins?.length > 0}
-	<div class={mergeCss('bg-atm-sand border-t border-atm-sand-border w-full px-4 pt-1', className)}>
+	<div
+		role="region"
+		aria-label={translate('timelineRegion')}
+		class={mergeCss('bg-atm-sand border-t border-atm-sand-border w-full px-4 pt-1', className)}
+	>
 		<!-- Caption: which series this is; the city-wide default needs none. Kept tight
 		     so the bar grows by one small line at most. -->
 		{#if hideGlobal && localLabel}
