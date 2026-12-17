@@ -139,7 +139,9 @@ its name. For an old name, today's name follows in brackets. Addresses
 appear once you type a house number. When you pick a place, the map
 selects the tiles that place lies in.
 
-![The same three-part screen. In the middle, an L-shaped group of blue tiles is outlined in thick orange, and the timeline along the bottom has turned orange. The cards on the right are almost all detailed black-and-white engravings of grand buildings and busy squares. The place is the Dam, found by its old name “de Plaetse”, which the filter panel shows as “Tiles of de Plaetse (now Dam)”. The 219 results are Beeldbank prints, mostly 17th-century views of the Dam, the town hall and the exchange.](images/about/place-en.jpg "Searching by place name")
+![A dashed orange outline circles the search box and the tag below it, where a search starts. The same three-part screen. In the middle, an L-shaped group of blue tiles is outlined in thick orange, and the timeline along the bottom has turned orange. The cards on the right are almost all detailed black-and-white engravings of grand buildings and busy squares. The place is the Dam, found by its old name “de Plaetse”, which the filter panel shows as “Tiles of de Plaetse (now Dam)”. The 219 results are Beeldbank prints, mostly 17th-century views of the Dam, the town hall and the exchange.](images/about/place-en.jpg "Searching by place name")
+
+![A dashed orange outline circles the search box and the tag below it, where a search starts. The search word “tram” sits as a tag in the filter panel on the left, and the map in the middle has thinned out to a few blue tiles, one of them outlined in orange near the Rokin. On the right are black-and-white photographs of trams on the Rokin and the Damrak from the 1930s and a 1944 diary excerpt by Celina Veffer, with every occurrence of “tram” highlighted. The counts in the filters show where the word occurs: in Beeldbank images, Delpher newspaper texts and diary stories.](images/about/text-search-en.jpg "Searching by keyword")
 
 The timeline at the bottom of the screen lets you select data from a
 particular period. If you select a tile in the Jordaan for the period
@@ -181,7 +183,7 @@ automatically add extra descriptions to sources, making them easier to
 find and search. Topics can be ticked on or off as desired, to include
 them in a search or exclude them from it.
 
-![The filter panel on the left shows a long list of topics with checkboxes, of which only “Animals” is ticked. On the right are cards with black-and-white photographs of animals: a deer, a goat, a bison, storks in a meadow and penguins at a pool, each card tagged with small labels underneath. They are 1938 photographs from Artis zoo, from the tile around the zoo. Each topic in the list is followed by its number of results.](images/about/tags-en.jpg "Filtering by topic")
+![A dashed orange outline circles the ticked topic. The filter panel on the left shows a long list of topics with checkboxes, of which only “Animals” is ticked. On the right are cards with black-and-white photographs of animals: a deer, a goat, a bison, storks in a meadow and penguins at a pool, each card tagged with small labels underneath. They are 1938 photographs from Artis zoo, from the tile around the zoo. Each topic in the list is followed by its number of results.](images/about/tags-en.jpg "Filtering by topic")
 
 In this way, the topics draw connections between data sources that
 would otherwise remain invisible. This makes the Amsterdam Time Machine
