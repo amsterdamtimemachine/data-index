@@ -2,5 +2,246 @@
 
 ## The Amsterdam Time Machine Data Index
 
-The English version of this page is being written. Until it is ready, switch to
-NL at the top of the page for the full text in Dutch.
+![A wide map of Amsterdam in pale beige and light-blue water, almost entirely covered by a grid of small blue squares. The squares are densest and darkest in the city centre and along the main streets, and fade out towards the edges, with gaps where there is nothing. A row of word buttons runs across the top, and a thin timeline with year labels from 1500 to now runs along the bottom. Each square is a tile of the city, and the deeper its blue, the more records it holds.](images/about/map-en.jpg "Map view")
+
+The Amsterdam Time Machine offers a platform for location-based access
+to historical information about the city of Amsterdam as it has taken
+shape over the past centuries, in continuous interaction with all the
+people who lived, worked and spent time there. This map application
+serves as an entry point to the various data sources of Amsterdam and
+national heritage institutions that are available as Linked Open Data or
+that emerged in the context of the different Amsterdam Time Machine
+pilot projects. The map offers an index of the available data, which can
+be surfaced through location and time, and in which users can browse to
+see what we know about the history of a given place.
+
+The Data Index is the front door to the Amsterdam Time Machine. It is
+not a place to gather and download data of your own; it is designed as
+an index that gives you an impression of which data are available, so
+you can develop new research questions around them. Step into the
+Amsterdam Time Machine through this new front door and discover the
+possibilities of historical sources opened up in space and time — for
+historical research and for other applications in the heritage sector,
+in the public and private sector, and by the general public.
+
+## Why are we doing this?
+
+If you do historical research, you quickly discover that every heritage
+institution manages and provides access to its own datasets, which means
+researchers have to consult multiple archives and search through
+different databases. Traditional interfaces require users to know in
+advance what they are looking for. That can be a barrier when you do not
+know exactly what is available. This challenge led us to look for an
+alternative approach: Many historical map applications curate material
+and tell stories with it, as points of interest to click on. The Data
+Index does not curate. It shows the available data themselves, their
+availability and their history, for the whole city at once, and it shows
+presence and absence alike.
+
+The map acts as a central entry point through which digital data sources
+from various cultural heritage institutions and historical sources can
+be searched at the same time. There is a direct link to the original
+sources so you can view them in context and retrieve more information.
+The Amsterdam Time Machine thereby connects a location on the map with
+the sources that are kept and described in the data spaces of the
+different institutions.
+
+## How does the Data Index work?
+
+The map shows present-day Amsterdam. The map data comes from
+OpenStreetMap and is served through OpenFreeMap using the Web Mercator
+projection. We start from today’s map because readers already know this
+city. Older maps of Amsterdam will be added later. They will come from
+the Amsterdam Time Machine pilot project with the Allard Pierson map
+collection. With these maps we can show how the city grew and changed
+over the centuries.
+
+The map shows only the rudimentary outlines of the city. This map is not
+meant for city navigation. It gives just enough of the familiar city to
+recognize where you are for data to stay in the foreground. To find the
+area around a specific street or address, use the search bar.
+
+The interface lays a fixed grid of tiles over the map. This form of data
+visualisation is called a heat map. The tile is the unit of place on the
+map. All tiles have the same size, each tile is about 130 by 130 metres.
+This is small enough to show differences within a neighbourhood and it
+is also large enough to see and click. The timeline below the map runs
+from 1500 to the present. It is divided into periods of 25 years. To
+avoid the few richest tiles and periods taking all the colour and
+leaving everything else looking empty, the heat map and the timeline use
+logarithmic scales.
+
+The sources locate their data with different precision: some use an
+exact address or a building, others use a street or a larger region.
+Depending on the source a photograph may be tied to a single address or
+to an entire neighbourhood. The Data Index currently holds about 400,000
+items. Drawn as they are, they would become a mix of points, lines and
+areas that pile up and hide each other. The grid turns them into one
+readable picture which shows the density of the area covered by sources.
+An item appears in each tile that its place touches. An item tied to an
+address sits in one tile. An item tied to a street runs along the tiles
+of that street. An item tied to a neighbourhood covers every tile of
+that neighbourhood. When you select several tiles, an item that covers
+more than one of them is counted once in the total.
+
+At a glance you can see where the sources hold a lot of data and where
+they hold little or none. With the timeline you can watch this picture
+change over the centuries. The bluer a tile is, the more data there is
+about that part of Amsterdam in the chosen period. Where there is no
+tile, no data are yet available in the Amsterdam Time Machine for that
+location. There is no view of a single street or address.
+
+The panel on the right lists the items of the selected tiles as cards,
+in the chosen period and with the chosen filters. A card shows the
+item’s title, what kind of item it is and the place it is tied to. Where
+the source has one, the card also shows a picture or a text. Open a card
+to see all its fields and where it comes from. Each card links to the
+original record at the source.
+
+The list can be ordered in five ways. “Van alles wat” is the default and
+gives a cross-section: every data type and every dataset with data in
+the tile is represented in a mixed order. “Precies gelokaliseerd” puts
+first the items that cover the fewest tiles, such as a single house.
+“Precies gedateerd” puts first the items with the narrowest dating, such
+as a single day. These two orders still let data types and datasets take
+turns. “Oudste eerst” and “Nieuwste eerst” order the items by date.
+
+## How to use the Data Index
+
+The Data Index can be searched in several ways:
+
+- spatially (via the map, by clicking the blue tiles)
+- by place name (via the search bar, by typing a street, address,
+  building or neighbourhood)
+- temporally (across time, via the timeline)
+- by keyword (via the search bar, by typing a word)
+- by data type (ticking image, text, person, event or story on or off)
+- by dataset source (ticking the various sources on or off)
+- by scale (ticking address, building, street or area on or off, the
+  kind of place an item is tied to)
+- by topic (via machine-learning-generated topic classifications that
+  can be ticked on or off to filter the results)
+
+To start exploring, click the blue tiles on the map of Amsterdam to
+display data from that area. To search for a specific place or for
+keywords in the data, use the search bar on the left. The available data
+resulting from your filters, search and tile selection are then shown
+together in the right-hand panel.
+
+![A three-part screen: a filter panel with checkboxes on the left, a narrow strip of blue map tiles in the middle with one tile outlined in orange, and a large panel of cards in three columns on the right. The cards mix old drawings, a colourful watercolour of a garden, black-and-white photographs and short text excerpts. They are the 267 records for the selected tile in the Vondelpark: among them a Beeldbank drawing of the park, two 1944 diary entries by Toby Vos, one illustrated with the rose garden, and a 1931 photograph of a relay race.](images/about/selection-en.jpg "An example of the data display")
+
+The search bar also knows the historical names of places. It finds a
+place by its current name, by a former name or by an old spelling.
+Typing “Plaetse”, for example, finds the Dam, which was called de
+Plaetse until 1600. Its names from the French period, Revolutieplein and
+Napoleonplein, lead to the Dam as well. Each result shows the years of
+its name. For an old name, today's name follows in brackets. Addresses
+appear once you type a house number. When you pick a place, the map
+selects the tiles that place lies in.
+
+![The same three-part screen. In the middle, an L-shaped group of blue tiles is outlined in thick orange, and the timeline along the bottom has turned orange. The cards on the right are almost all detailed black-and-white engravings of grand buildings and busy squares. The place is the Dam, found by its old name “de Plaetse”, which the filter panel shows as “Tiles of de Plaetse (now Dam)”. The 219 results are Beeldbank prints, mostly 17th-century views of the Dam, the town hall and the exchange.](images/about/place-en.jpg "Searching by place name")
+
+The timeline at the bottom of the screen lets you select data from a
+particular period. If you select a tile in the Jordaan for the period
+1900–1925, for example, photographs of workers' housing may be shown
+alongside newspaper articles about strikes.
+
+The taller a bar in the timeline, the more data can be found from that
+period. The blue timeline shows the data for the whole city. The red
+timeline shows the data in the current selection, which is outlined in
+red on the map. Desktop users can switch between these two timelines
+with the button in the bottom right of the application.
+
+![A thin horizontal strip with year labels every 25 years from 1500 to now, and a light-blue bar above them that is barely visible at the start and grows thicker towards the right. One period, 1925–1950, is framed in dark brown. It shows how much data the whole city has per period: little before 1600, the most from 1850 onwards.](images/about/timeline-global.jpg "The timeline of the whole city")
+
+![The same strip with orange bars instead of blue, and long empty stretches between them. There are thin bars between 1750 and 1825, then thicker ones from 1875, the thickest at the very end, where 2000–now is framed. These are the periods in which the selected tile has data.](images/about/timeline-local-en.jpg "The timeline of the current tile")
+
+In addition, a number of topics from urban life have been identified
+that the data can be filtered by. These are:
+
+- Animals
+- Architectural drawings
+- Art
+- Bird's-eye views
+- Bridges and canals
+- Buildings
+- Construction and demolition
+- Events
+- Harbour and industry
+- Interiors
+- Maps
+- Parks and greenery
+- People and portraits
+- Shops and trade
+- Transport
+
+These topics are far from complete, but they give an impression of
+how machine learning and other AI techniques can be used to
+automatically add extra descriptions to sources, making them easier to
+find and search. Topics can be ticked on or off as desired, to include
+them in a search or exclude them from it.
+
+![The filter panel on the left shows a long list of topics with checkboxes, of which only “Animals” is ticked. On the right are cards with black-and-white photographs of animals: a deer, a goat, a bison, storks in a meadow and penguins at a pool, each card tagged with small labels underneath. They are 1938 photographs from Artis zoo, from the tile around the zoo. Each topic in the list is followed by its number of results.](images/about/tags-en.jpg "Filtering by topic")
+
+In this way, the topics draw connections between data sources that
+would otherwise remain invisible. This makes the Amsterdam Time Machine
+Data Index a heuristic tool for developing new research questions.
+Please note: this classification system is still experimental, and its
+accuracy has not yet been tested and validated. Any incorrect
+identifications have been deliberately left in place, to make visible
+that automatically generated descriptions also have their limitations.
+
+Everything you do in the Data Index is saved in the link in your
+browser’s address bar. This includes the period, the filters, the
+selected tiles or place and the order of the list. Copy the link to
+share exactly what you see with a colleague. The Data Index itself
+stores none of this. It keeps no personal data and does not track how
+you use it.
+
+The Data Index also shows what we do not yet know. The areas without
+tiles and the data density (lighter or darker blue tiles) raise
+questions about the available data as a result of collecting practices,
+institutional priorities in providing access, and possible biases in
+historical documentation. Why are certain neighbourhoods extensively
+documented while others remain empty? Why are there relatively few
+sources about people? In this sense, the Amsterdam Time Machine Data
+Index also invites a critical look at data and digitisation, and at the
+relationship between those sources and historical reality.
+
+## Available data sources
+
+At present, the following sources can be searched:
+
+- Part of the image bank of the Amsterdam City Archives
+  (Stadsarchief Amsterdam)
+- The Delpher newspaper database (a sample of articles that mention
+  a specific address in Amsterdam)
+- Person data from Joods Monument (Jewish Monument), from Aan het
+  juiste adres
+- Cinema Context programmes
+- Amsterdam Diaries Time Machine stories
+
+The current datasets span the 16th century to the present and contain
+newspaper and magazine articles, stories about the city, cinema
+programmes, architectural drawings and historical photographs, data on
+people and stories about the past of Amsterdam. Other datasets will be
+added over time, starting with the datasets from the Amsterdam Time
+Machine pilot projects (see
+[www.amsterdamtimemachine.nl](http://www.amsterdamtimemachine.nl) and
+<https://zenodo.org/communities/atm/>).
+
+## What you see is what you get
+
+The Data Index provides access to data by linking directly to the
+digitised object as it is kept, described and presented in the
+collections of the heritage institutions. No curation is carried out and
+no contextualisation is added, which means that all digitisation, OCR or
+metadata omissions are presented exactly as they are available at the
+source holder. By making the results available in this way, we hope to
+contribute to awareness of, and discussion around, the possibilities of
+working with digital methods and techniques to provide access to digital
+heritage.
+
+## Credits
+
+The viewer for the Amsterdam Time Machine Data Index was developed by Matúš Solčány of the [UvA Humanities Labs](https://aihr.uva.nl/humanities-labs/humanities-labs.html), in close collaboration with Ivan Kisjes (1976–2025) of the Amsterdam Time Machine and the [CREATE Lab](https://www.create.humanities.uva.nl/). Stijn van Hannen of the UvA Humanities Labs developed the AI classification pipeline and contributed to the backend architecture. Thanks to an additional update by Berit Janssen of the UvA Humanities Labs, the connections to [Delpher](https://www.delpher.nl/) at the [Koninklijke Bibliotheek](https://www.kb.nl/) in The Hague and to part of the [image bank](https://archief.amsterdam/uitleg/beeldbank/13-zoeken-in-de-beeldbank) of the [Amsterdam City Archives](https://www.amsterdam.nl/stadsarchief/) were realised. With the addition of the Joods Monument of the [Jewish Cultural Quarter](https://jck.nl/), Leon van Wissen (CREATE Lab) made a start on implementing the sources from [Aan het juiste adres](https://aanhetjuisteadres.nl/). The remaining sources from that application will gradually be added to the Amsterdam Time Machine Data Index as well. Ingeborg Verheul, Boudewijn Koopmans and Julia Noordegraaf (UvA) took care of project management, accountability and impact development.

@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { translate } from '#lib/utils/translations.js';
+
 	interface Props {
 		displayPeriods: string[];
 		timelineHeight: number;
@@ -7,7 +9,7 @@
 
 	function labelFor(period: string, i: number): string {
 		if (i === displayPeriods.length - 1) {
-			return 'Nu';
+			return translate('timelineNow');
 		}
 		return period;
 	}

@@ -175,19 +175,19 @@ describe('formatPeriod', () => {
 
 describe('subjectPhrase', () => {
 	test('a cell, a place in one cell, a place across cells', () => {
-		expect(subjectPhrase({ kind: 'cell', cellId: '3_4' })).toBe('van deze cel');
+		expect(subjectPhrase({ kind: 'cell', cellId: '3_4' })).toBe('van deze tegel');
 		expect(
 			subjectPhrase({
 				kind: 'place',
 				place: match({ name: 'Kalverstraat', matchedName: 'Kalverstraat', cells: [1] })
 			})
-		).toBe('van de cel van Kalverstraat');
+		).toBe('van de tegel van Kalverstraat');
 		expect(
 			subjectPhrase({
 				kind: 'place',
 				place: match({ name: 'Kalverstraat', matchedName: 'Kalverstraat', cells: [1, 2] })
 			})
-		).toBe('van de cellen van Kalverstraat');
+		).toBe('van de tegels van Kalverstraat');
 	});
 });
 

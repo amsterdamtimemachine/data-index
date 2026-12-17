@@ -412,9 +412,15 @@
 
 <!-- inline 100dvh tracks the mobile browser chrome; browsers without dvh drop the
      declaration and fall back to the h-screen class -->
-<div class="relative flex flex-col w-screen h-screen" style:height="100dvh">
+<!-- Two rows: the map, then the timeline. The features panel sits in the map's row but
+     comes after the timeline in the markup, so keyboard and screen reader order is
+     filters, timeline, results, while the screen shows the timeline at the bottom. -->
+<div
+	class="relative grid grid-rows-[minmax(0,1fr)_auto] grid-cols-[minmax(0,1fr)] w-screen h-screen"
+	style:height="100dvh"
+>
 	<h1 class="sr-only">{translate('siteTitle')}</h1>
-	<div class="relative flex-1">
+	<div class="relative row-start-1 col-start-1">
 		{#if currentHeatmap && dimensions}
 			<Heatmap
 				heatmap={currentHeatmap}
@@ -460,11 +466,30 @@
 				class="absolute top-3 left-3 max-w-[calc(100%-1.5rem)]"
 			/>
 		{/if}
+	</div>
 
-		{#if showPanel && panelSubject}
+	{#if histogram}
+		<TimePeriodSelector
+			period={currentPeriod}
+			{histogram}
+			localHistogram={timelineScope.histogram}
+			selectionHistogram={timelineScope.subjectSeries}
+			localLabel={timelineScope.label}
+			onToggleLocal={timelineScope.onToggle}
+			localToggleOn={timelineScope.switchOn}
+			localAvailable={timelineScope.available}
+			onPeriodChange={handlePeriodChange}
+			class="row-start-2 col-start-1 z-40 bg-atm-sand border-t border-atm-sand-border"
+		/>
+	{/if}
+
+	{#if showPanel && panelSubject}
+		<div class="relative z-30 row-start-1 col-start-1 pointer-events-none">
 			<div
 				bind:this={panelElement}
-				class="z-30 absolute top-0 right-0 w-full h-full bg-atm-sand overflow-hidden border-l border-solid border-atm-sand-border shadow-[-5px_0px_20px_5px_rgba(0,0,0,0.07)]"
+				role="region"
+				aria-label={translate('results')}
+				class="pointer-events-auto absolute top-0 right-0 w-full h-full bg-atm-sand overflow-hidden border-l border-solid border-atm-sand-border shadow-[-5px_0px_20px_5px_rgba(0,0,0,0.07)]"
 				style:width={panelWidth}
 			>
 				<FeaturesPanelResizeHandle cols={panelCols} onSizeChange={(cols) => (panelCols = cols)} />
@@ -488,21 +513,6 @@
 					/>
 				</div>
 			</div>
-		{/if}
-	</div>
-
-	{#if histogram}
-		<TimePeriodSelector
-			period={currentPeriod}
-			{histogram}
-			localHistogram={timelineScope.histogram}
-			selectionHistogram={timelineScope.subjectSeries}
-			localLabel={timelineScope.label}
-			onToggleLocal={timelineScope.onToggle}
-			localToggleOn={timelineScope.switchOn}
-			localAvailable={timelineScope.available}
-			onPeriodChange={handlePeriodChange}
-			class="z-40 bg-atm-sand border-t border-atm-sand-border"
-		/>
+		</div>
 	{/if}
 </div>

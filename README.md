@@ -209,7 +209,7 @@ erDiagram
 - **place**: Physical location identity (id, type, name); `source` is the provider agent
 - **place_geometry**: A place's geometry (RD / EPSG:28992) and the period it was valid (1:1 with place)
 - **place_historical_name**: Dated past names linked to places (addresses, streets), used to show what a location was called at a given time. Undated Adamlink name variants (spelling variants, abbreviations, old names without a date) are kept too, as rows without a `since` or `until`: a row with a period is an observation of what the place was called then, a row without one is a label. The place search finds labels and shows the current name in brackets after them, while feature-to-place resolution and name canonicalisation consider dated rows only
-- **tags**: Classifier vocabulary, keyed by the classifier's own labels (e.g. `bridge_canal`); the app shows them in Dutch by id. Assigned to features through `feature_tags`, one row per feature, tag and tagger run (`source`). For now only images carry tags
+- **tags**: Classifier vocabulary, keyed by the classifier's own labels (e.g. `bridge_canal`); the app shows them by id, in Dutch or English. Assigned to features through `feature_tags`, one row per feature, tag and tagger run (`source`). For now only images carry tags
 - **features**: Images, texts, persons, events and stories linked to places and displayed in the UI.
 - **relation** / **feature_to_place**: How a feature relates to a place, one row per link. Each source names its relation: an article or an image `isAbout` an address, a cinema programme is `screenedAt` its venue's address, a Joods Monument person `hadLastLivingLocation`. The card words the relation before the place name through the app's translation map
 - **place_cells**: Pre-computed spatial grid that powers the heatmap. Each place is mapped to the 100m cells its geometry covers (one cell for a point, many for a street or neighbourhood). Features inherit cell coverage through their place link, cell assignments are stored once per place rather than duplicated per feature.
@@ -289,7 +289,7 @@ Each match carries the matched name, the id of the matched historical name row w
 
 ### Language
 
-The UI is Dutch by default and English with `lang=en` in the URL; the NL/EN switch beside the About button writes it. The strings live in `packages/app/src/lib/utils/translations/nl.ts` and `en.ts`, which must carry the same keys. Source data (titles, descriptions, place and dataset names) is never translated, and topics show in English as the classifier's own labels. The about page has one text per language, `content.nl.svx` and `content.en.svx`. `PUBLIC_DUTCH_ONLY=true` keeps the site Dutch: the switch is hidden and `lang=en` is ignored.
+The UI is Dutch by default and English with `lang=en` in the URL; the NL/EN switch beside the About button writes it. The strings live in `packages/app/src/lib/utils/translations/nl.ts` and `en.ts`, which must carry the same keys. Source data (titles, descriptions, place and dataset names) is never translated; topics, keyed by the classifier's labels, have a name in each language. The about page has one text per language, `content.nl.svx` and `content.en.svx`.
 
 ### Text search
 

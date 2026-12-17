@@ -3,20 +3,20 @@ import { resultsSentence, mapSentence, periodValueText } from './announcements';
 
 describe('resultsSentence', () => {
 	test('several pages: the page first, then the count and the subject', () => {
-		expect(resultsSentence(1204, 3, 100, 'van deze cel')).toBe(
-			'Pagina 3 van 13, 1204 features van deze cel'
+		expect(resultsSentence(1204, 3, 100, 'van deze tegel')).toBe(
+			'Pagina 3 van 13, 1204 features van deze tegel'
 		);
 	});
 
 	test('a single page has no page part', () => {
-		expect(resultsSentence(26, 1, 100, 'van de cel van Kalverstraat')).toBe(
-			'26 features van de cel van Kalverstraat'
+		expect(resultsSentence(26, 1, 100, 'van de tegel van Kalverstraat')).toBe(
+			'26 features van de tegel van Kalverstraat'
 		);
 	});
 
 	test('one feature and none are worded as such', () => {
-		expect(resultsSentence(1, 1, 100, 'van deze cel')).toBe('1 feature van deze cel');
-		expect(resultsSentence(0, 1, 100, 'van deze cel')).toBe('Geen features van deze cel');
+		expect(resultsSentence(1, 1, 100, 'van deze tegel')).toBe('1 feature van deze tegel');
+		expect(resultsSentence(0, 1, 100, 'van deze tegel')).toBe('Geen features van deze tegel');
 	});
 });
 
