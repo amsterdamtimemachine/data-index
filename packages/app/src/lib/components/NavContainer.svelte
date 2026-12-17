@@ -71,6 +71,8 @@
 	/>
 	<div
 		id="filters-panel"
+		role="region"
+		aria-label={translate('filters')}
 		class="w-full h-full flex flex-col"
 		inert={!isExpanded}
 		aria-hidden={!isExpanded}

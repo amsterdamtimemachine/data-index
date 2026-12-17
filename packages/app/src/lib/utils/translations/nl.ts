@@ -75,12 +75,12 @@ export const NL = {
 	reshuffle: 'Schud opnieuw',
 
 	// UI labels
-	searchPlaceholder: 'Zoek een plek of zoekterm',
+	searchPlaceholder: 'Zoek een plek of trefwoord',
 	// the dropdown's text search row; {term} stands for what was typed
 	searchInData: 'Zoek ‘{term}’ in gegevens',
 	clearSearchFilter: 'Verwijder zoekfilter',
-	cellsOf: 'Cellen van',
-	cellOf: 'Cel van',
+	cellsOf: 'Tegels van',
+	cellOf: 'Tegel van',
 	clearPlaceFilter: 'Verwijder plekfilter',
 	imageUnavailable: 'Afbeelding niet beschikbaar',
 	noFeaturesForSelection: 'Geen features gevonden voor deze selectie en periode.',
@@ -121,16 +121,21 @@ export const NL = {
 	opensInNewWindow: 'opent in nieuw venster',
 	// the map region and its canvas, which the arrow keys pan
 	mapRegion: 'Kaart van Amsterdam',
+	// the timeline and the site's own menu, as screen readers list them among the page's parts
+	timelineRegion: 'Tijdlijn',
+	// the timeline's last label, the present
+	timelineNow: 'Nu',
+	siteNavigation: 'Hoofdmenu',
 	mapCanvas: 'Kaart, verschuif met de pijltjestoetsen',
 	mapKeyboardHint: 'Kies een plek met het zoekveld, of een periode met de tijdlijn.',
 	// a filter section's question mark; the heading follows
 	explainAbout: 'Uitleg over',
-	pauseSearchTerm: 'Pauzeer zoekterm',
-	resumeSearchTerm: 'Pas zoekterm toe',
+	pauseSearchTerm: 'Pauzeer trefwoord',
+	resumeSearchTerm: 'Pas trefwoord toe',
 	closeFeature: 'Feature sluiten',
 	closeFeaturesPanel: 'Paneel sluiten',
 	expandImage: 'Afbeelding vergroten',
-	selectedCellPosition: 'Positie van de geselecteerde cel op de kaart',
+	selectedCellPosition: 'Positie van de geselecteerde tegel op de kaart',
 	panelWidth: 'Paneelbreedte (kolommen)',
 
 	// controls, for screen readers
@@ -146,7 +151,7 @@ export const NL = {
 		'Klik op {button} rechtsonder om de tijdlijn van de selectie te tonen: daar zie je in welke periodes de selectie wel features heeft.',
 	emptyPanelBarHint:
 		'Kies op de tijdlijn {picture} een periode met een rode balk: daar heeft de selectie wel features.',
-	emptyPanelOtherCell: 'Of kies een andere cel op de kaart.',
+	emptyPanelOtherCell: 'Of kies een andere tegel op de kaart.',
 	localTimelineAlt: 'Tijdlijn van de selectie met rode balken',
 	// the timeline hover
 	// the cell under the pointer, in the order its id has in a link (cell=51_53)
@@ -172,20 +177,20 @@ export const NL = {
 	// the collapsed filter status line
 	statusAtScale: 'op',
 	statusInDatasets: 'in',
-	statusInCellsOf: 'in de cellen van',
-	statusWithSearch: 'met zoekterm',
+	statusInCellsOf: 'in de tegels van',
+	statusWithSearch: 'met trefwoord',
 	statusAboutTopics: 'over',
 	// the search tooltip; {border} stands for the map's outline glyph
-	markTooltip: 'Gemarkeerde woorden zijn wat je zoekterm vond.',
+	markTooltip: 'Gemarkeerde woorden zijn wat je trefwoord vond.',
 	searchTooltip:
-		'Een zoekterm doorzoekt titels, beschrijvingen en de gegevens op de kaart, zoals auteur, geboorteplaats, film of dagboektekst, binnen de toegepaste filters. Wat gevonden is, staat gemarkeerd op de kaart. Bij een gekozen plek markeert de gouden rand {border} op de kaart de cellen waarin de plek ligt.',
-	ofThisCell: 'van deze cel',
-	timelineOfCell: 'Tijdlijn van deze cel',
+		'Een trefwoord doorzoekt titels, beschrijvingen en de gegevens op de kaart, zoals auteur, geboorteplaats, film of dagboektekst, binnen de toegepaste filters. Wat gevonden is, staat gemarkeerd op de kaart. Bij een gekozen plek markeert de gouden rand {border} op de kaart de tegels waarin de plek ligt.',
+	ofThisCell: 'van deze tegel',
+	timelineOfCell: 'Tijdlijn van deze tegel',
 	timelineOf: 'Tijdlijn van',
 	toggleLocalTimeline: 'Tijdlijn van de selectie tonen',
 	toggleGlobalTimeline: 'Tijdlijn van de hele stad tonen',
-	ofCellsOf: 'van de cellen van',
-	ofCellOf: 'van de cel van',
+	ofCellsOf: 'van de tegels van',
+	ofCellOf: 'van de tegel van',
 	// after an old place name, the name it goes by now; {name} stands for it
 	nowKnownAs: '(nu {name})',
 	// place window words: "vanaf 1923", "1380 tot 1663", "in 1853"
@@ -199,6 +204,11 @@ export const NL = {
 	existed: 'bestond',
 	nameHeld: 'naam',
 	recorded: 'vermeld',
+	// an address noted on several registers: "6× vermeld tussen 1802 en 1943"
+	recordedTimes: '{count}× vermeld tussen {first} en {last}',
+	// the years a historical division was in force: "wijkindeling 1600 tot 1850"
+	districtDivision: 'wijkindeling',
+	neighbourhoodDivision: 'buurtindeling',
 	currentRegister: 'huidig',
 	filters: 'Filters',
 	// the heading over an expanded card's provenance

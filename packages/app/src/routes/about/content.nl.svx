@@ -2,6 +2,8 @@
 
 ## De Amsterdam Time Machine Data Index
 
+![Een brede kaart van Amsterdam in lichtbeige met lichtblauw water, bijna helemaal bedekt met een raster van kleine blauwe vierkanten. De vierkanten zijn het dichtst en het donkerst in het centrum en langs de grote straten, en worden lichter naar de randen toe, met open plekken waar niets is. Bovenaan loopt een rij knoppen met woorden, onderaan een smalle tijdlijn met jaartallen van 1500 tot nu. Elk vierkant is een tegel van de stad: hoe donkerder het blauw, hoe meer bronnen erin.](images/about/map-nl.jpg "Kaartweergave")
+
 De Amsterdam Time Machine biedt een platform voor locatiegebonden
 toegang tot historische informatie over de stad Amsterdam zoals deze
 vorm kreeg in de afgelopen eeuwen, in voortdurende interactie met alle
@@ -14,16 +16,14 @@ data, die via locatie en tijd zichtbaar kunnen worden gemaakt en waarin
 gebruikers kunnen grasduinen om te zien wat we weten over de
 geschiedenis van die plek.
 
-Deze kaart is een eerste ontwerp van de 'voordeur' van de Amsterdam Time
-Machine en zal in de komende jaren worden verrijkt met nieuwe data en
-functionaliteiten. Het is géén plek om eigen data te verzamelen en te
-downloaden, maar ontworpen als index om een indruk te krijgen van welke
-data er beschikbaar zijn en daar zelf nieuwe onderzoeksvragen over te
-kunnen ontwikkelen. Stap binnen in de Amsterdam Time Machine door deze
-nieuwe voordeur en ontdek de mogelijkheden van in ruimte en tijd
-ontsloten historische bronnen voor historisch onderzoek en andere
-toepassingen in de erfgoedsector, in de publiek-private sector en door
-het brede publiek.
+De data index is de ‘voordeur’ van de Amsterdam Time Machine. Het is
+géén plek om eigen data te verzamelen en te downloaden, maar ontworpen
+als index om een indruk te krijgen van welke data er beschikbaar zijn en
+daar zelf nieuwe onderzoeksvragen over te kunnen ontwikkelen. Stap door
+deze nieuwe voordeur de Amsterdam Time Machine binnen en ontdek wat
+historische bronnen gekoppeld aan plaats en tijd kunnen betekenen voor
+historisch onderzoek en andere toepassingen in de erfgoedsector, in de
+publiek-private sector en door het brede publiek.
 
 ## Waarom doen we dit?
 
@@ -34,149 +34,232 @@ verschillende databases moeten doorzoeken. Traditionele interfaces
 vereisen dat gebruikers van tevoren weten waar ze naar op zoek zijn. Dat
 kan een barrière vormen, wanneer je niet precies weet wat er beschikbaar
 is. Deze uitdaging leidde ertoe dat we een alternatieve benadering
-hebben gezocht: in plaats van data te gebruiken om verhalen te
-vertellen, bieden we met de nieuwe kaartinterface een data index,
-waarmee de beschikbaarheid en geschiedenis van de data zelf worden
-belicht.
+hebben gezocht. Veel historische kaartapplicaties cureren materiaal en
+vertellen er verhalen mee, in de vorm van aanklikbare punten op de
+kaart. De data index cureert niet. Hij laat de beschikbare data zelf
+zien, hun beschikbaarheid en hun geschiedenis, voor de hele stad
+tegelijk, en toont daarbij zowel aanwezigheid als afwezigheid.
 
 De kaart dient als een centrale ingang waarmee digitale databronnen van
 verschillende instellingen voor cultureel erfgoed en historische bronnen
 tegelijk te doorzoeken zijn. Er is een directe koppeling naar de
 originele bronnen om die in context te kunnen bekijken en meer
 informatie op te halen. De Amsterdam Time Machine legt daarmee een link
-tussen locatie op de kaart en de bronnen die in de dataruimtes van de
-verschillende instellingen bewaard en beschreven zijn.
+tussen locatie op de kaart en de bronnen die in collecties van
+verschillende erfgoedinstellingen bewaard en beschreven zijn.
 
-## De kaart
+## Hoe werkt de data index?
 
-Voor de weergave van de plattegrond van de stad is een grafische kaart
-gebruikt die Amsterdam anno 2025 weergeeft (OpenStreetMap data via
-MapTiler, Web Mercator projectie). Dit vanuit het idee dat zoeken op een
-kaart begint vanuit de actuele parate kennis van de gebruiker van de
-lay-out van de stad. Oudere kaarten van Amsterdam zullen op termijn
-toegevoegd worden, als deze via het Amsterdam Time Machine pilotproject
-met de kaartencollectie van Allard Pierson beschikbaar zijn gemaakt.
-Hiermee kunnen we groei en ontwikkeling van de stad door de eeuwen heen
+De kaart toont het Amsterdam van nu. De kaartgegevens komen van
+OpenStreetMap en worden aangeboden via OpenFreeMap in de Web
+Mercator-projectie. We beginnen bij de kaart van vandaag, omdat
+gebruikers deze stad al kennen. Oudere kaarten van Amsterdam zullen op
+termijn toegevoegd worden. Die komen uit het Amsterdam Time Machine
+pilotproject met de kaartencollectie van Allard Pierson. Hiermee kunnen
+we de groei en ontwikkeling van de stad door de eeuwen heen
 visualiseren.
 
-De interface verdeelt Amsterdam in tegels ter grootte van een buurt op
-een vaste geografische 'hittekaart', met een tijdlijn die zich uitstrekt
-van de 17e eeuw tot nu in perioden van 50 jaar. Zowel de ruimtelijke
-'hittekaart' als de tijdlijn geven de gegevensdichtheid weer op
-logaritmische schalen. Elke tegel op de kaart biedt een momentopname van
-historische data van die buurt in de gegeven periode, zoals die
-momenteel beschikbaar zijn via de Amsterdam Time Machine.
+De kaart toont alleen de rudimentaire contouren van de stad. Deze kaart
+is niet bedoeld om mee door de stad te navigeren. Hij laat net genoeg
+van de vertrouwde stad zien om te herkennen waar je bent, zodat de data
+op de voorgrond blijven. Gebruik de zoekbalk om de omgeving van een
+specifieke straat of een specifiek adres te vinden.
 
-Over de kaart van Amsterdam ligt een raster van blokjes. Hoe blauwer een
-blokje kleurt, hoe meer data er over een bepaald deel van Amsterdam te
-vinden is. Klik op een blokje en je krijgt aan de rechterkant van het
-scherm een overzicht van de beschikbare data.
+De interface legt een vast raster van tegels over de kaart. Deze vorm
+van datavisualisatie heet een hittekaart. De tegel is de eenheid van
+plaats op de kaart. Alle tegels zijn even groot: elke tegel is ongeveer
+130 bij 130 meter. Dat is klein genoeg om verschillen binnen een buurt
+te laten zien en tegelijk groot genoeg om ze te kunnen onderscheiden en
+aan te klikken. De tijdlijn onder de kaart loopt van 1500 tot heden en
+is verdeeld in perioden van 25 jaar. De hittekaart en de tijdlijn
+gebruiken logaritmische schalen om te voorkomen dat de tegels en
+tijdsperiodes met de meeste data alle kleur opeisen en de rest leeg
+lijkt.
 
-![Kaartweergave](images/map.png "Screenshot van de kaartweergave")
+De bronnen zijn aan locaties gekoppeld op verschillende niveaus van
+precisie: sommige via een exact adres of een gebouw, andere op basis van
+een straat of een groter gebied. Afhankelijk van de bron kan een foto
+gekoppeld zijn aan één adres of aan een hele buurt. De data index bevat
+momenteel ongeveer 400.000 items. Zouden we die tekenen zoals ze zijn,
+dan ontstaat een mengeling van punten, lijnen en vlakken die zich
+opstapelen en elkaar verbergen. Het raster maakt er één leesbaar beeld
+van, dat laat zien hoe dicht elk gebied door bronnen is gedekt. Een item
+verschijnt in elke tegel die zijn plaats raakt. Een item dat aan een
+adres is gekoppeld, ligt in één tegel. Een item dat aan een straat is
+gekoppeld, loopt langs de tegels van die straat. Een item dat aan een
+buurt is gekoppeld, beslaat elke tegel van die buurt. Als je meerdere
+tegels selecteert, wordt een item dat meer dan één tegel beslaat één
+keer meegeteld in het totaal.
 
-## Hoe werkt deze data index?
+In één oogopslag zie je waar de bronnen veel data bevatten en waar
+weinig of geen. Met de tijdlijn kun je dit beeld door de eeuwen heen
+zien veranderen. Hoe blauwer een tegel kleurt, hoe meer data er in de
+gekozen periode over dat deel van Amsterdam te vinden is. Geen tegel
+betekent: voor deze locatie zijn er nog geen data beschikbaar in de
+Amsterdam Time Machine. Afzonderlijke straten of adressen worden niet
+weergegeven.
+
+Het paneel aan de rechterkant toont de items van de geselecteerde
+tegels, binnen de gekozen periode en met de gekozen filters. Elk item
+verschijnt als een bronkaart: een compacte weergave met de titel van het
+item, het soort item en de plaats waaraan het gekoppeld is. Heeft de
+bron een afbeelding of tekst beschikbaar, dan toont de bronkaart die
+ook. Open een bronkaart om alle velden te zien en waar het item vandaan
+komt. Elk resultaat heeft een link naar het oorspronkelijke record bij
+de erfgoedinstelling die de bijbehorende collectie beheert.
+
+De resultatenlijst kan op vijf manieren worden gesorteerd. ‘Van alles
+wat’ is de standaard en geeft een dwarsdoorsnede: elk datatype en elke
+dataset met data in de huidige tegel komt in gevarieerde volgorde aan
+bod. ‘Precies gelokaliseerd’ zet de items voorop die de minste tegels
+beslaan, zoals één enkel huis. ‘Precies gedateerd’ zet de items voorop
+met de meest precieze datering, bijvoorbeeld één enkele dag. Bij deze
+twee volgordes blijven datatypen en datasets elkaar afwisselen. ‘Oudste
+eerst’ en ‘Nieuwste eerst’ sorteren de items op datum.
+
+## Hoe gebruik je de data index?
 
 In de data index kan op verschillende manieren gezocht worden:
 
-- ruimtelijk (via de kaart, door het aanklikken van de blauwe tegels),
-- temporeel (door de tijd heen, via de tijdbalk)
-- op type data (aan- of uitvinken van beeld, persoon, of tekst)
-- thematisch (via door machine learning gegenereerde
+- ruimtelijk (via de kaart, door het aanklikken van de blauwe tegels)
+- op plaatsnaam (via de zoekbalk, door een straat, adres, gebouw of
+  buurt in te typen)
+- temporeel (door de tijd heen, via de tijdlijn)
+- op trefwoord (via de zoekbalk, door een woord in te typen)
+- op inhoudstype (aan- of uitvinken van afbeelding, evenement, persoon,
+  tekst of verhaal)
+- op dataset (aan- of uitvinken van de verschillende datasets)
+- op schaal (aan- of uitvinken van adres, gebouw, straat of gebied: het
+  soort plaats waaraan een item gekoppeld is)
+- op onderwerp (via door machine learning gegenereerde
   onderwerpclassificaties die aan- en uitgevinkt kunnen worden om de
   resultaten te filteren)
 
 Om te beginnen met zoeken, klik je op de blauwe tegels op de kaart van
-Amsterdam om gegevens uit dat gebied weer te geven. Aan de rechterkant
-van het scherm worden vervolgens de beschikbare afbeeldingen, teksten en
-personen samen weergegeven in een uitklapvenster.
+Amsterdam om gegevens uit dat gebied weer te geven. Gebruik de zoekbalk
+aan de linkerkant om naar een specifieke plaats of naar trefwoorden in
+de data te zoeken. De beschikbare data die uit je filters, zoekopdracht
+en tegelselectie volgen, worden vervolgens samen weergegeven in het
+paneel aan de rechterkant.
 
-![Een voorbeeld van de dataweergave](images/app.png "Screenshot van een voorbeeld van de dataweergave")
+![Een scherm in drie delen: links een filterpaneel met vinkjes, in het midden een smalle strook blauwe tegels waarvan er één oranje omlijnd is, en rechts een groot paneel met kaarten in drie kolommen. De kaarten tonen oude tekeningen, een kleurrijke aquarel van een tuin, zwart-witfoto’s en korte stukken tekst. Het zijn de 267 bronnen van de geselecteerde tegel in het Vondelpark, waaronder een tekening van het park uit de Beeldbank, twee dagboekfragmenten van Toby Vos uit 1944, één met een aquarel van het rosarium, en een foto van een estafette uit 1931.](images/about/selection-nl.jpg "Een voorbeeld van de dataweergave")
 
-Onder aan het scherm is een tijdlijn te vinden die loopt van 1500 tot
-heden, verdeeld in blokken van telkens 50 jaar. Via deze tijdlijn is het
-mogelijk data uit een bepaalde tijdsperiode te selecteren. Als je
-bijvoorbeeld een cel in de Jordaan selecteert voor de periode 1900-1950,
-kunnen foto\'s van arbeiderswoningen worden getoond naast
-krantenartikelen over stakingen.
+De zoekbalk kent ook de historische namen van plaatsen. Een plaats kan
+worden gevonden via de huidige naam, een vroegere naam of een oude
+spelling. Wie bijvoorbeeld ‘Plaetse’ intypt, vindt de Dam, die tot 1600
+de Plaetse heette. Ook de namen uit de Franse tijd, Revolutieplein en
+Napoleonplein, leiden naar de Dam. Elk resultaat toont de jaren waarin
+de naam gold. Bij een oude naam volgt de huidige naam tussen haakjes.
+Adressen verschijnen zodra je een huisnummer intypt. Als je een plaats
+kiest, laat de kaart de tegels zien waaronder die plaats ligt.
 
-De omvang van het blauwe blokje in de tijdlijn correspondeert met de
-hoeveelheid data: hoe hoger het blokje, hoe meer data er uit deze
-periode te vinden zijn. Geen blauwe tegel betekent: voor deze locaties
-zijn nog geen data beschikbaar in de Amsterdam Time Machine.
+![Een oranje stippellijn omcirkelt het zoekveld en het label eronder, waar een zoekopdracht begint. Hetzelfde scherm in drie delen. In het midden is een L-vormige groep blauwe tegels dik oranje omlijnd, en de tijdlijn onderaan is oranje geworden. De kaarten rechts zijn bijna allemaal gedetailleerde zwart-witgravures van statige gebouwen en drukke pleinen. De plaats is de Dam, gevonden via de oude naam ‘de Plaetse’, die het filterpaneel toont als ‘Tegels van de Plaetse (nu Dam)’. De 219 resultaten zijn prenten uit de Beeldbank, vooral 17de-eeuwse gezichten op de Dam, het stadhuis en de beurs.](images/about/place-nl.jpg "Zoeken op plaatsnaam")
 
-![De tijdlijn](images/timeline.png "Screenshot van de tijdlijnweergave")
+![Een oranje stippellijn omcirkelt het zoekveld en het label eronder, waar een zoekopdracht begint. Het trefwoord ‘tram’ staat als label in het filterpaneel links, en de kaart in het midden is uitgedund tot een paar blauwe tegels, waarvan er één bij het Rokin oranje omlijnd is. Rechts staan zwart-witfoto’s van trams op het Rokin en het Damrak uit de jaren 1930 en een dagboekfragment van Celina Veffer uit 1944, met overal het woord ‘tram’ gemarkeerd. De aantallen in de filters laten zien waar het woord voorkomt: in afbeeldingen uit de Beeldbank, krantenteksten uit Delpher en verhalen uit de dagboeken.](images/about/text-search-nl.jpg "Zoeken op trefwoord")
 
-De data index biedt via een keuzemenu toegang tot 3 typen data: beeld,
-tekst en persoon. Deze categorieën zijn naar wens aan of uit te vinken
-om in de zoekactie mee te nemen of van de zoekactie uit te sluiten.
+Via de tijdlijn onder aan het scherm is het mogelijk data uit een
+bepaalde tijdsperiode te selecteren. Als je bijvoorbeeld een tegel in de
+Jordaan selecteert voor de periode 1900-1925, kunnen foto’s van
+arbeiderswoningen worden getoond naast krantenartikelen over stakingen.
 
-![Keuzemenu datatype](images/filters.png "Screenshot van het keuzemenu voor datatype")
+De hoogte van een blokje in de tijdlijn geeft aan hoeveel data er binnen
+die periode te vinden zijn. De blauwe tijdlijn toont de data voor de
+hele stad. De rode tijdlijn toont de data in de huidige selectie, die op
+de kaart rood omlijnd is. Desktopgebruikers kunnen met de knop
+rechtsonder in de applicatie tussen deze twee tijdlijnen wisselen.
 
-Daarnaast is een aantal thema's uit het stedelijk leven geïdentificeerd
-op basis waarvan de data gefilterd kan worden. Dit zijn:
+![Een smalle horizontale strook met jaartallen om de 25 jaar van 1500 tot nu, en daarboven een lichtblauwe balk die aan het begin nauwelijks zichtbaar is en naar rechts dikker wordt. Eén periode, 1925–1950, is donkerbruin omlijnd. De strook laat zien hoeveel data de hele stad per periode heeft: weinig vóór 1600, het meest vanaf 1850.](images/about/timeline-global.jpg "De tijdlijn van de hele stad")
 
-- natuur/dieren/katten
-- wonen/huizen
-- mobiliteit/verkeer/wielen
+![Dezelfde strook, met oranje balken in plaats van blauwe en lange lege stukken ertussen. Tussen 1750 en 1825 staan dunne balken, vanaf 1875 dikkere, met de dikste helemaal aan het eind, waar 2000–nu is omlijnd. Dit zijn de perioden waarin de geselecteerde tegel data heeft.](images/about/timeline-local-nl.jpg "De tijdlijn van de huidige tegel")
 
-Deze categorieën zijn verre van compleet, maar geven een indruk van de
+Daarnaast is een aantal onderwerpen uit het stedelijk leven
+geïdentificeerd op basis waarvan de data gefilterd kan worden. Dit zijn:
+
+- Bouw en sloop
+- Bouwtekeningen
+- Bruggen en grachten
+- Dieren
+- Evenementen
+- Gebouwen
+- Haven en industrie
+- Interieurs
+- Kaarten
+- Kunst
+- Mensen en portretten
+- Parken en groen
+- Vervoer
+- Vogelvlucht
+- Winkels en handel
+
+Deze onderwerpen zijn verre van compleet, maar geven een indruk van de
 manier waarop je met *machine learning* en andere AI-technieken bronnen
 automatisch kunt voorzien van extra beschrijvingen die ze beter vindbaar
-en doorzoekbaar maken. Thematische categorieën kunnen desgewenst aan- of
-uitgevinkt worden om bepaalde thema's in de zoekopdracht mee te nemen of
-uit te sluiten.
+en doorzoekbaar maken. Onderwerpen kunnen desgewenst aan- of uitgevinkt
+worden om ze in de zoekopdracht mee te nemen of ervan uit te sluiten.
 
-Op deze wijze worden thematische verbanden gelegd tussen de databronnen
-die anders niet zichtbaar zijn. Hiermee fungeert de Amsterdam Time
-Machine data index als een heuristische tool om nieuwe onderzoeksvragen
-te ontwikkelen. Let op: dit classificatiesysteem is nog experimenteel en
-de nauwkeurigheid ervan is nog niet getoetst en gevalideerd; eventuele
-foute identificaties zijn expres in stand gelaten om zichtbaar te maken
-dat automatisch gegenereerde beschrijvingen ook beperkingen kennen.
+![Een oranje stippellijn omcirkelt het aangevinkte onderwerp. Het filterpaneel links toont een lange lijst onderwerpen met vinkjes, waarvan alleen ‘Dieren’ is aangevinkt. Rechts staan kaarten met zwart-witfoto’s van dieren: een hert, een geit, een bizon, ooievaars in een weiland en pinguïns bij een vijver, elk met kleine labels eronder. Het zijn foto’s uit 1938 van Artis, uit de tegel rond de dierentuin. Achter elk onderwerp in de lijst staat het aantal resultaten.](images/about/tags-nl.jpg "Filteren op onderwerp")
 
-De data index laat ook zien wat we nog niet weten. De 'onbetegelde'
+Op deze wijze worden via de onderwerpen verbanden gelegd tussen de
+databronnen die anders niet zichtbaar zijn. Hiermee fungeert de
+Amsterdam Time Machine data index als een heuristische tool om nieuwe
+onderzoeksvragen te ontwikkelen. Let op: dit classificatiesysteem is nog
+experimenteel en de nauwkeurigheid ervan is nog niet getoetst en
+gevalideerd; eventuele foute identificaties zijn expres in stand
+gehouden om zichtbaar te maken dat automatisch gegenereerde
+beschrijvingen ook beperkingen kennen.
+
+Alles wat je in de data index doet, wordt verwerkt in de link in de
+adresbalk van je browser. Dat geldt voor de periode, de filters, de
+geselecteerde tegels of plaats en de volgorde van de lijst. Kopieer de
+link om precies wat je ziet met een collega te delen. De data index zelf
+slaat hier niets van op. Hij bewaart geen persoonsgegevens en houdt niet
+bij hoe je hem gebruikt.
+
+De data index laat ook zien wat we nog niet weten. De ‘onbetegelde’
 gebieden en de gegevensdichtheid (lichter of donkerderblauwe tegels)
 roepen vragen op over de beschikbare data als gevolg van
-verzamelpraktijken, institutionele prioriteiten in de ontsluiting en
-mogelijke vooroordelen in historische documentatie. Waarom worden
-bepaalde buurten uitgebreid gedocumenteerd en blijven andere leeg?
-Waarom zijn er meer beelden en teksten dan bronnen over personen? In
-deze zin nodigt de Amsterdam Time Machine data index ook uit tot een
-kritische blik op data en digitalisering en de relatie van die bronnen
-met de historische werkelijkheid.
+verzamelpraktijken, institutionele prioriteiten in de ontsluiting van
+bronnen en mogelijke vooroordelen in historische documentatie. Waarom
+worden bepaalde buurten uitgebreid gedocumenteerd en blijven andere
+leeg? Waarom zijn er relatief weinig bronnen over personen? In die zin
+nodigt de Amsterdam Time Machine data index ook uit tot een kritische
+blik op data en digitalisering en de relatie van die bronnen met de
+historische werkelijkheid.
 
-Beschikbare databronnen:
+## Beschikbare databronnen
 
 Op dit moment zijn de volgende bronnen doorzoekbaar:
 
-- Een deel van de **beeldbank** van het Stadsarchief Amsterdam
-- Krantenbank **Delpher** (met AI doorzocht op bronnen waarbij een
-  straatnaam en huisnummer genoemd wordt)
-- **Joods monument** uit **Aan het juiste adres**
+- Een deel van de Beeldbank van het Stadsarchief Amsterdam
+- Delpher Kranten (een selectie van artikelen waarin een specifiek
+  adres in Amsterdam genoemd wordt)
+- Persoonsgegevens van het Joods Monument uit Aan het juiste
+  adres
+- Bioscoopprogramma’s uit Cinema Context
+- Verhalen uit de Amsterdam Diaries Time Machine
 
-De huidige datasets beslaan de 17de eeuw tot heden en bevatten
-persoonsgegevens, kranten- en tijdschriftartikelen,
-architectuurtekeningen en historische foto's. Er is een kleine selectie
-gemaakt uit beschikbare datasets om een eerste *proof of concept* te
-maken. Andere datasets zullen in de loop van de tijd worden toegevoegd,
-om te beginnen met de datasets uit de Amsterdam Time Machine
-pilotprojecten (zie
+De huidige datasets beslaan de 16de eeuw tot het heden en bevatten
+kranten- en tijdschriftartikelen, verhalen over de stad,
+bioscoopprogramma’s, architectuurtekeningen en historische foto’s,
+persoonsgegevens en verhalen over het verleden van Amsterdam. Andere
+datasets zullen in de loop van de tijd worden toegevoegd, om te beginnen
+met de datasets uit de Amsterdam Time Machine pilotprojecten (zie
 [www.amsterdamtimemachine.nl](http://www.amsterdamtimemachine.nl) en
 <https://zenodo.org/communities/atm/>).
 
-## Wat je ziet is wat je krijgt
+## ‘What you see is what you get’
 
 De data index geeft toegang tot data door direct te linken naar het
 gedigitaliseerde object zoals dat in de collecties van de
 erfgoedinstellingen wordt bewaard, beschreven en gepresenteerd. Er wordt
 geen curatie gedaan of contextualisering toegevoegd, wat betekent dat
 alle digitaliserings-, OCR- of metadata-omissies gepresenteerd worden
-zoals ze bij de bronhouder beschikbaar zijn. Door de resultaten op deze
+zoals deze in de originele bron voorkomen. Door de resultaten op deze
 manier beschikbaar te stellen, hopen we bij te dragen aan de
-bewustwording en de discussie rond de mogelijkheden van het werken met
+bewustwording en de discussie rondom de mogelijkheden van het werken met
 digitale methoden en technieken om toegang te bieden tot digitaal
 erfgoed.
 
 ## Totstandkoming
 
-De viewer van de Amsterdam Time Machine data index is ontwikkeld door Matúš Solčány van de Humanities Labs van de [UvA](https://aihr.uva.nl/humanities-labs/humanities-labs.html), in nauwe samenwerking met Ivan Kisjes (1976-2025) van de Amsterdam Time Machine en het [CREATE Lab](https://www.create.humanities.uva.nl/). Dankzij een additionele update door Berit Janssen van de Humanities Labs van de UvA zijn de verbinding met [Delpher](https://www.delpher.nl/) van de [Koninklijke Bibliotheek](https://www.kb.nl/) in Den Haag en met een deel van de [Beeldbank](https://archief.amsterdam/uitleg/beeldbank/13-zoeken-in-de-beeldbank) van het [Stadsarchief Amsterdam](https://www.amsterdam.nl/stadsarchief/) gerealiseerd. Leon van Wissen (CREATE Lab) heeft met de toevoeging van het Joods Monument van het [Joods Historisch Kwartier](https://jck.nl/) een begin gemaakt met de implementatie van de bronnen uit [Aan het juiste adres](https://aanhetjuisteadres.nl/). De overige bronnen uit deze applicatie zullen gaandeweg ook aan de Amsterdam Time Machine data index worden toegevoegd. Ingeborg Verheul, Boudewijn Koopmans en Julia Noordegraaf (UvA) verzorgden de projectleiding, de verantwoording en de impactdevelopment.  
+De viewer van de Amsterdam Time Machine data index is ontwikkeld door Matúš Solčány van de Humanities Labs van de [UvA](https://aihr.uva.nl/humanities-labs/humanities-labs.html), in nauwe samenwerking met Ivan Kisjes (1976-2025) van de Amsterdam Time Machine en het [CREATE Lab](https://www.create.humanities.uva.nl/). Stijn van Hannen van de Humanities Labs van de UvA ontwikkelde de AI-classificatiepipeline en droeg bij aan de backend-architectuur. Dankzij een additionele update door Berit Janssen van de Humanities Labs van de UvA zijn de verbinding met [Delpher](https://www.delpher.nl/) van de [Koninklijke Bibliotheek](https://www.kb.nl/) in Den Haag en met een deel van de [Beeldbank](https://archief.amsterdam/uitleg/beeldbank/13-zoeken-in-de-beeldbank) van het [Stadsarchief Amsterdam](https://www.amsterdam.nl/stadsarchief/) gerealiseerd. Leon van Wissen (CREATE Lab) heeft met de toevoeging van het Joods Monument van het [Joods Cultureel Kwartier](https://jck.nl/) een begin gemaakt met de implementatie van de bronnen uit [Aan het juiste adres](https://aanhetjuisteadres.nl/). De overige bronnen uit deze applicatie zullen gaandeweg ook aan de Amsterdam Time Machine data index worden toegevoegd. Ingeborg Verheul, Boudewijn Koopmans en Julia Noordegraaf (UvA) verzorgden de projectleiding, de verantwoording en de impactdevelopment.
