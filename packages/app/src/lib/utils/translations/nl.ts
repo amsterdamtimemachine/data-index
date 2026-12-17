@@ -123,6 +123,8 @@ export const NL = {
 	mapRegion: 'Kaart van Amsterdam',
 	// the timeline and the site's own menu, as screen readers list them among the page's parts
 	timelineRegion: 'Tijdlijn',
+	// the timeline's last label, the present
+	timelineNow: 'Nu',
 	siteNavigation: 'Hoofdmenu',
 	mapCanvas: 'Kaart, verschuif met de pijltjestoetsen',
 	mapKeyboardHint: 'Kies een plek met het zoekveld, of een periode met de tijdlijn.',

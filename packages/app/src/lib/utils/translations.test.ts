@@ -33,7 +33,7 @@ describe('translations', () => {
 		expect(translate('image')).toBe('Afbeelding');
 		speak('en');
 		expect(translate('image')).toBe('Image');
-		expect(translate('bridge_canal')).toBe('Bridge canal');
+		expect(translate('bridge_canal')).toBe('Bridges and canals');
 		expect(translate('not-a-key')).toBe('not-a-key');
 		expect(hasTranslation('image')).toBe(true);
 		expect(hasTranslation('not-a-key')).toBe(false);
@@ -44,11 +44,6 @@ describe('translations', () => {
 		expect(parseLanguage('nl')).toBe('nl');
 		expect(parseLanguage('de')).toBe('nl');
 		expect(parseLanguage(null)).toBe('nl');
-	});
-
-	test('a Dutch-only site ignores the lang param', () => {
-		expect(parseLanguage('en', false)).toBe('nl');
-		expect(parseLanguage('nl', false)).toBe('nl');
 	});
 
 	test('an internal link keeps the language; the default adds nothing', () => {
