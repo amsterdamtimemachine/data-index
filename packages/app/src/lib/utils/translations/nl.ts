@@ -75,7 +75,7 @@ export const NL = {
 	reshuffle: 'Schud opnieuw',
 
 	// UI labels
-	searchPlaceholder: 'Zoek een plek of zoekterm',
+	searchPlaceholder: 'Zoek een plek of trefwoord',
 	// the dropdown's text search row; {term} stands for what was typed
 	searchInData: 'Zoek ‘{term}’ in gegevens',
 	clearSearchFilter: 'Verwijder zoekfilter',
@@ -130,8 +130,8 @@ export const NL = {
 	mapKeyboardHint: 'Kies een plek met het zoekveld, of een periode met de tijdlijn.',
 	// a filter section's question mark; the heading follows
 	explainAbout: 'Uitleg over',
-	pauseSearchTerm: 'Pauzeer zoekterm',
-	resumeSearchTerm: 'Pas zoekterm toe',
+	pauseSearchTerm: 'Pauzeer trefwoord',
+	resumeSearchTerm: 'Pas trefwoord toe',
 	closeFeature: 'Feature sluiten',
 	closeFeaturesPanel: 'Paneel sluiten',
 	expandImage: 'Afbeelding vergroten',
@@ -178,12 +178,12 @@ export const NL = {
 	statusAtScale: 'op',
 	statusInDatasets: 'in',
 	statusInCellsOf: 'in de tegels van',
-	statusWithSearch: 'met zoekterm',
+	statusWithSearch: 'met trefwoord',
 	statusAboutTopics: 'over',
 	// the search tooltip; {border} stands for the map's outline glyph
-	markTooltip: 'Gemarkeerde woorden zijn wat je zoekterm vond.',
+	markTooltip: 'Gemarkeerde woorden zijn wat je trefwoord vond.',
 	searchTooltip:
-		'Een zoekterm doorzoekt titels, beschrijvingen en de gegevens op de kaart, zoals auteur, geboorteplaats, film of dagboektekst, binnen de toegepaste filters. Wat gevonden is, staat gemarkeerd op de kaart. Bij een gekozen plek markeert de gouden rand {border} op de kaart de tegels waarin de plek ligt.',
+		'Een trefwoord doorzoekt titels, beschrijvingen en de gegevens op de kaart, zoals auteur, geboorteplaats, film of dagboektekst, binnen de toegepaste filters. Wat gevonden is, staat gemarkeerd op de kaart. Bij een gekozen plek markeert de gouden rand {border} op de kaart de tegels waarin de plek ligt.',
 	ofThisCell: 'van deze tegel',
 	timelineOfCell: 'Tijdlijn van deze tegel',
 	timelineOf: 'Tijdlijn van',
